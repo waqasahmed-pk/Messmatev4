@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.glass-card {
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(51, 65, 85, 0.4);
+}
+
+html:not(.dark) body {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+html:not(.dark) .glass-card {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+}
